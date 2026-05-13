@@ -1,0 +1,11 @@
+with open("D:/Data Analyst/Python/Hari_2/file/data.txt", "w") as file:
+    file.write("Baris1\n")
+    file.write("Baris2\n")
+    file.write("Baris3\n")
+    file.write("Baris4\n")
+    file.write("Baris5\n")
+    file.write("Baris6\n")
+    file.write("Baris7\n")
+    file.write("Baris8\n")
+    file.write("Baris9\n")
+    file.write("Baris10\n")

@@ -1,0 +1,13 @@
+Baris1
+Baris2
+Baris3
+Baris4
+Baris5
+Baris6
+Baris7
+Baris8
+Baris9
+Baris10
+Baris1 dari append
+Baris2 dari append
+Baris3 dari append
